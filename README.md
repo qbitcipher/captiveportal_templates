@@ -54,6 +54,15 @@ This project is licensed under the [MIT License](LICENSE).
 
 You are welcome to use, modify, and distribute these templates in accordance with the terms of the license.
 
+
+## Third-party notice
+
+Portions of the templates are based on third-party open-source projects.
+Original authorship and applicable licensing terms are documented in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+See the [LICENSE](LICENSE) file for licensing information.
+
 ---
 
 Developed as part of a cybersecurity awareness demonstration and shared to make the associated resources available to the community.
